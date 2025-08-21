@@ -1,0 +1,13 @@
+/* CSS para a página de CAPEX */
+.container-capex {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 2rem;
+}
